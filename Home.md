@@ -15,3 +15,14 @@ It contains lecture slides, assignments, books and course outlines for each seme
 
 
 
+2. [2nd Semester](https://github.com/Syed007Hassan/Fast-Material-CS-SE/tree/main/2ND%20SEMESTER)
+* [Object Oriented Programming](https://github.com/Syed007Hassan/Fast-Material-CS-SE/tree/main/2ND%20SEMESTER/CS217%20OOP)
+* [Object Oriented Programming - Lab](https://github.com/Syed007Hassan/Fast-Material-CS-SE/tree/main/2ND%20SEMESTER/CL217%20OOP%20LAB )
+* [Intro to Software Engineering](https://github.com/Syed007Hassan/Fast-Material-CS-SE/tree/main/2ND%20SEMESTER/SE110%20INTRO%20TO%20SE)
+* [Communication & Presentation Skills](https://github.com/Syed007Hassan/Fast-Material-CS-SE/tree/main/2ND%20SEMESTER/SS152%20CPS)
+* [Communication & Presentation Skills - Lab](https://github.com/Syed007Hassan/Fast-Material-CS-SE/tree/main/2ND%20SEMESTER )
+* [Islamic and Religious Studies](https://github.com/Syed007Hassan/Fast-Material-CS-SE/tree/main/2ND%20SEMESTER/ISL )
+* [Discrete Structures](https://github.com/Syed007Hassan/Fast-Material-CS-SE/tree/main/2ND%20SEMESTER/CS211%20Discrete%20Structures )
+
+
+
